@@ -6,10 +6,10 @@ Welcome to my repository containing supplementary documents, project details, an
 
 ## 📁 Featured PDF Documents
 
-| Project / Document | Description | Direct Link |
-| :--- | :--- | :---: |
-| 🤖 **Mobile Robotics** | Project documentation covering autonomous navigation and mobile robot control systems. | [📄 View Mobile_Robo.pdf](./Mobile_Robo.pdf) |
-| 🎯 **Image Segmentation** | Computer Vision research & implementation focused on advanced segmentation techniques. | [📄 View Segmentation.pdf](./Segmentation.pdf) |
+| Project / Document | Description | Language | Direct Link |
+| :--- | :--- | :---: | :---: |
+| 🤖 **Mobile Robotics** | Project documentation covering autonomous navigation and mobile robot control systems. | 🇵🇱 Polish | [📄 View Mobile_Robo.pdf](./Mobile_Robo.pdf) |
+| 🎯 **Image Segmentation** | Computer Vision research & implementation focused on advanced segmentation techniques. | 🇬🇧 English | [📄 View Segmentation.pdf](./Segmentation.pdf) |
 
 ---
 
